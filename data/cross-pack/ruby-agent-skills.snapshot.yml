@@ -15,7 +15,7 @@
 #   3. Re-run the v3 cross-pack verifier (bin/cross-pack-verify.mjs) and
 #      update documented_name_collisions to the recomputed intersection.
 
-companion_repository: shubhamtaywade82/ruby-agent-skills
+companion_repository: shubhamtaywade82/agentic-rails-pack
 companion_commit: "1a3553b31e04d9842f1a7b2a2a4a21c222a27918"  # = tag v1.5.0, the pinned ref
 captured_at: "2026-11-24"
 skills:

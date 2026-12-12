@@ -394,8 +394,8 @@ skills:
 cross_pack:
   schema_version: 3
   companions:
-    - pack: ruby-agent-skills
-      repo: https://github.com/shubhamtaywade82/ruby-agent-skills
+    - pack: agentic-rails-pack
+      repo: https://github.com/shubhamtaywade82/agentic-rails-pack
       pinned_ref: v1.5.0
       snapshot: data/cross-pack/ruby-agent-skills.snapshot.yml
       seam_skill: react-rails-integration
@@ -407,45 +407,45 @@ cross_pack:
       seam_skill: react-node-integration
       language: typescript
   # Collision registry against the companion packs, in the shared v3 entry
-  # shape (mirroring ruby-agent-skills' registry, which marks every entry
+  # shape (mirroring agentic-rails-pack's registry, which marks every entry
   # `companion_wins` from its side — symmetric to `this_pack_wins` here).
-  # ruby-agent-skills ships deprecated scaffolds whose names this pack owns;
+  # agentic-rails-pack (formerly ruby-agent-skills) ships deprecated scaffolds whose names this pack owns;
   # node-agent-skills shares zero names (every node skill is `node-`-prefixed).
   # The verifier recomputes the intersection from the companion snapshots and
   # fails when this registry disagrees with it.
   name_collisions:
     - skill_name: agent-workflow
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the agent-workflow contract.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the agent-workflow contract.
     - skill_name: react-architecture
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: react-component-engineering
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: react-data-fetching
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: react-testing-engineering
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: typescript-core-engineering
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: typescript-runtime-contracts
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
     - skill_name: typescript-type-design
-      companion_pack: ruby-agent-skills
+      companion_pack: agentic-rails-pack
       resolution: this_pack_wins
-      rationale: Deprecated scaffold in ruby-agent-skills; this pack owns the replacement.
+      rationale: Deprecated scaffold in agentic-rails-pack; this pack owns the replacement.
   seam_contracts:
     - boundary: react-client-to-rails-backend
       primary_in_this_pack: react-rails-integration
@@ -455,8 +455,8 @@ cross_pack:
         - react-data-fetching
         - react-forms-validation
         - browser-authentication
-      companion_pack: ruby-agent-skills
-      companion_side: ruby-agent-skills/skills/rails-react-integration
+      companion_pack: agentic-rails-pack
+      companion_side: agentic-rails-pack/skills/rails-react-integration
       routing_doc: router/ROUTING.md#backend-companion-packs
     - boundary: react-client-to-node-backend
       primary_in_this_pack: react-node-integration
