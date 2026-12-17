@@ -1,6 +1,13 @@
+# v3 marker (additive). Existing v1 parsers ignore this key.
+# See docs/CROSS_PACK_SCHEMA.md for the full v3 contract.
+schema_version: 3
 version: 1
-name: react-agent-skills
-description: Production-grade React + TypeScript engineering skills for AI coding agents.
+pack:
+  name: react-agent-skills
+  language: TypeScript
+  runtime: React
+  homepage: https://github.com/shubhamtaywade82/react-agent-skills
+  license: MIT
 skills:
   - name: agent-workflow
     path: skills/agent-workflow/SKILL.md
