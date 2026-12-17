@@ -57,3 +57,17 @@ Keep commits scoped to one contract surface (skills, routing, evals, packaging, 
 - `docs/AGENT_INTEGRATION.md`, `docs/AGENT_OPERATING_MODEL.md` — agent operating layers.
 - `docs/PROMOTION_METADATA.md`, `docs/RELEASE_PROMOTION.md`, `docs/FINAL_RELEASE_CHECKLIST.md` — release process.
 - Companion packs: `ruby-agent-skills`, `node-agent-skills`.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are tracked locally as markdown files under `.scratch/`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Five canonical triage roles (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout (`GLOSSARY.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
