@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Manifest: `pack.stacks: [react-typescript, nextjs]` and `work_kinds` hints on 15 activity skills (debugging, review, architecture, migrations, upgrades, performance, test reliability, documentation, production release, repository archetypes), so agentic-sdlc-kit's work router (`kit work route`, ADR-0052) offers them for that kind of work without anyone naming a skill. Both fields are optional v3 additions documented in `docs/CROSS_PACK_SCHEMA.md`, including the v3 loader rules and migration path.
+
 ## 0.1.0 (2026-11-24)
 
 ### Enrichment band 4: the 3x eval-corpus tier
