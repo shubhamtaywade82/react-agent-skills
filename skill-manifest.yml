@@ -5,6 +5,8 @@ version: 1
 pack:
   name: react-agent-skills
   language: TypeScript
+  # Kit stack ids (agentic-sdlc-kit `kit inspect`) this pack serves; work routing reads it.
+  stacks: [react-typescript, nextjs]
   runtime: React
   homepage: https://github.com/shubhamtaywade82/react-agent-skills
   license: MIT
@@ -18,18 +20,22 @@ skills:
   - name: frontend-repository-archetypes
     path: skills/frontend-repository-archetypes/SKILL.md
     triggers: [repository archetype, repo classification, monorepo detection]
+    work_kinds: [explore]
   - name: frontend-risk-classification
     path: skills/frontend-risk-classification/SKILL.md
     triggers: [risk classification, blast radius, change risk, verification level]
   - name: frontend-debugging
     path: skills/frontend-debugging/SKILL.md
     triggers: [debugging, browser debugging, console error, hydration bug, network bug, runtime regression]
+    work_kinds: [debug, fix]
   - name: react-architecture
     path: skills/react-architecture/SKILL.md
     triggers: [react architecture, feature architecture, composition]
+    work_kinds: [architecture-review, design]
   - name: frontend-architecture
     path: skills/frontend-architecture/SKILL.md
     triggers: [frontend architecture, module boundaries, dependency direction, feature boundaries]
+    work_kinds: [architecture-review, design]
   - name: frontend-browser-platform
     path: skills/frontend-browser-platform/SKILL.md
     triggers: [browser api, dom, events, url, workers, lifecycle]
@@ -57,6 +63,7 @@ skills:
   - name: react-testing-engineering
     path: skills/react-testing-engineering/SKILL.md
     triggers: [integration test]
+    work_kinds: [test-improve]
   - name: frontend-e2e
     path: skills/frontend-e2e/SKILL.md
     triggers: [e2e, end to end, user journey]
@@ -66,6 +73,7 @@ skills:
   - name: react-performance
     path: skills/react-performance/SKILL.md
     triggers: [performance, memoization, virtualization, profiling, bundle]
+    work_kinds: [optimize]
   - name: react-security
     path: skills/react-security/SKILL.md
     triggers: [react security, csrf, token, authorization, html]
@@ -102,15 +110,18 @@ skills:
   - name: frontend-dependency-management
     path: skills/frontend-dependency-management/SKILL.md
     triggers: [dependency, npm, pnpm, yarn, lockfile, upgrade, downgrade]
+    work_kinds: [upgrade]
   - name: frontend-production
     path: skills/frontend-production/SKILL.md
     triggers: [production, cdn, caching, service worker, release, rollback]
+    work_kinds: [release]
   - name: react-observability
     path: skills/react-observability/SKILL.md
     triggers: [observability, logging, telemetry, metrics, tracing, frontend monitoring]
   - name: react-review
     path: skills/react-review/SKILL.md
     triggers: [code review, audit, cleanup, technical debt]
+    work_kinds: [review]
   - name: typescript-core-engineering
     path: skills/typescript-core-engineering/SKILL.md
     triggers: [compiler, tsconfig, narrowing, generics, modules]
@@ -139,6 +150,7 @@ skills:
   - name: typescript-migration
     path: skills/typescript-migration/SKILL.md
     triggers: [javascript migration, typescript migration, strictness migration, type migration]
+    work_kinds: [migrate]
   - name: vite
     path: skills/vite/SKILL.md
     triggers: [vite config, vite plugin, vite env, vite build]
@@ -193,6 +205,7 @@ skills:
   - name: typescript-version-migration
     path: skills/typescript-version-migration/SKILL.md
     triggers: [typescript 6, typescript 7, ts migration, compiler upgrade]
+    work_kinds: [upgrade]
   - name: typescript-build-architecture
     path: skills/typescript-build-architecture/SKILL.md
     triggers: [tsc build, incremental build, declaration build]
@@ -226,9 +239,11 @@ skills:
   - name: frontend-web-performance
     path: skills/frontend-web-performance/SKILL.md
     triggers: [web vitals, LCP, INP, CLS, performance trace]
+    work_kinds: [optimize]
   - name: frontend-test-reliability
     path: skills/frontend-test-reliability/SKILL.md
     triggers: [flaky tests, test reliability, retries, sharding, determinism]
+    work_kinds: [test-improve]
   - name: frontend-visual-testing
     path: skills/frontend-visual-testing/SKILL.md
     triggers: [screenshot baseline, visual testing]
@@ -241,9 +256,11 @@ skills:
   - name: frontend-documentation
     path: skills/frontend-documentation/SKILL.md
     triggers: [frontend documentation, README, ADR, changelog, Storybook docs]
+    work_kinds: [document]
   - name: frontend-codemod-migration
     path: skills/frontend-codemod-migration/SKILL.md
     triggers: [codemod, migration, large refactor, automated transform]
+    work_kinds: [migrate, refactor]
   - name: react-accessibility-widgets
     path: skills/react-accessibility-widgets/SKILL.md
     triggers: [ARIA widget, dialog, menu, combobox, tabs, listbox, grid]
